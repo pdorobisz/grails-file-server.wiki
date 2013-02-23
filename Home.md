@@ -1,5 +1,5 @@
 ## Description
-This plugin allows you to serve files from any directory on disk. You can specify multiple "root" directories which contain files that should be served. In request you have to specify root directory you want to download file from and path to file (relative to root).
+This plugin provides controller that allows you to serve files from any directory on disk. You can specify multiple "root" directories which contain files that should be served. In request you have to specify root directory you want to download file from and path to file (relative to root).
 
 ## Configuration
 Add plugin to _grails-app/conf/BuildConfig.groovy_:
