@@ -29,6 +29,6 @@ Add all directories you want to serve files from to _grails-app/conf/Config.groo
 
 ## Usage
 Specify in URL root directory you want to download file from and path to file (relative to root directory):  
-`<APP_URL>/rootName/pathToFile/file`  
-For example `<APP_URL>/download/root1/dirA/dirB/somefile.txt` refers to (according to configuration given in example) `/path/to/dir1/dirA/dirB/somefile.txt`.  
+`<APP_URL>/download/rootName/pathToFile/file`  
+For example `<APP_URL>/download/root1/dirA/dirB/somefile.txt` refers to (according to configuration given in above example) `/path/to/dir1/dirA/dirB/somefile.txt`.  
 When file cannot be found or there is no root directory with name specified in URL controller will return error code 404.
