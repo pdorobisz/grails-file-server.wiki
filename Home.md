@@ -27,6 +27,13 @@ Add all directories you want to serve files from to _grails-app/conf/Config.groo
         "root2": "/path/to/dir2"
     ]
 
+To enable logging for plugin's controller add following to _grails-app/conf/Config.groovy_:
+
+    log4j = {
+        ...
+        debug 'grails.app.controllers.grails.plugins.fileserver'
+    }
+
 ## Usage
 Specify in URL root directory you want to download file from and path to file (relative to root directory):  
 `<APP_URL>/download/rootName/pathToFile/file`  
