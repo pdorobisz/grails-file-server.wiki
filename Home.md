@@ -8,7 +8,7 @@ Add plugin to _grails-app/conf/BuildConfig.groovy_:
         ...
         plugins {
             ...
-            runtime ':file-server:0.1'
+            runtime ':file-server:0.2'
         }
     }
 
@@ -16,7 +16,7 @@ Add _download_ controller provided by this plugin to _grails-app/conf/UrlMapping
 
     class UrlMappings {
         static mappings = {
-            "/download/$root/$path**"(controller: "download")
+            "/download/$root/$path**"(controller: "file")
         }
     }
 
@@ -31,7 +31,7 @@ To enable logging for plugin's controller add following to _grails-app/conf/Conf
 
     log4j = {
         ...
-        debug 'grails.app.controllers.grails.plugins.fileserver'
+        debug 'grails.app.controllers.org.grails.plugins.fileserver'
     }
 
 ## Usage
