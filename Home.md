@@ -8,7 +8,7 @@ Add plugin to _grails-app/conf/BuildConfig.groovy_:
         ...
         plugins {
             ...
-            runtime ':file-server:0.2'
+            runtime ':file-server:0.2.1'
         }
     }
 
